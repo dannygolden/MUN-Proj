@@ -1,0 +1,542 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:2:1-78:12
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:2:1-78:12
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:2:1-78:12
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:2:1-78:12
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\33b85d0ca3d453be0fcd5a29172b1d6d\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a7e6c20669d0cafbc5d55bb448cce90\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4061ec82208f0055e8e41ff254cfc88\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a81fc6bca57dc4f479e0a875443eeebb\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\fe61d3461947f0e05219b760e7789b77\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\262a067919a4973ea9e5c5970a02a22e\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c91bf56b974af516a72a03195a50cd55\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\3d663e83ad6500cd7b435728de4f25c9\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:2:1-8:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\6590e6421f59210bfd6f88163aaacb03\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\0273589abdec9246d924bceebc35cbfb\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\634bacd23d352d516c1e74d35d0bd73a\transformed\jetified-activity-1.8.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cf5e2ad3279e709f78a5086ebed404be\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\ebec7a1b91ed06030907bbe1e5d40bf5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dcbd6a4277f2bd61b88f385c330e9a9b\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\05dfdc4a59f656c1203cb58b4c0834f6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\69091038f3f37749c8a11de0edc75e62\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1666cff9c3c688e64c301669d34280a8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dc59e57bd939a217e667ee4fd38e7174\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\986e1c72ebd854bcbc35d40d9f06dbfa\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\10a78c63f6fdf908d7d025dca5bc22d2\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb732182fa8f6f17557cdbc27298665e\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4bbb9ecb3b73eecf94f966e937e28f9e\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\075cd6e6d13a5401b18721858d7a0ab3\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\29088c72f7cb0fa7e8c0adb39413f41d\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4f4057cdab9ff0ca7b77bad1d8a5df12\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9206db9c279e60563eb43536b79c5161\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4f1ec9577c86e51ace8fd08ad277b2e\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\332e0207ca5f058bc482f86a0b2b2560\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\682f13df0c88006edf3cdac06c2c9a45\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9b599775ec22277b152bc016e93360b0\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8df8b163f4aed4a560b2f2dd7b112d47\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1ef2f125463af90130ee4ca116fa2bb3\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5410e45721c1bf86f18ba0a6d14de8cf\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a4b220860b90d93c130561fd303270cd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7c9a2259775a25c237309f05ab1a0722\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f70498ad197fccaf4a7bc24f287fe347\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\909765e87c1691d589469d530f271adc\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\879cefc4637ff85caffb54e76a745a3b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:2:1-37:12
+MERGED from [androidx.room:room-rxjava3:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f22c070915dc8a269c0697b78845fc3d\transformed\jetified-room-rxjava3-2.4.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.sqlite:sqlite-framework:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\15d75f0e0892c93bce77854cc681c722\transformed\sqlite-framework-2.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\bb2a482c8dcb9a0a4e41ab23a219a76e\transformed\jetified-android-database-sqlcipher-4.5.0\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.sqlite:sqlite:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\70d34655e69798ae914faa06dbc9cb70\transformed\sqlite-2.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c7684b2236d614f9c2a6e0291f197a42\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4210e36f5f2bebb18be6914709349fbc\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\87838b578ba13f044cd8ae07c7972f64\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\14b805528e2156156593ab172c1d3bf2\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a3dffcc11072c7be1316d0ae7c01b49\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.dji:dji-sdk-v5-networkImp:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7b97f48d17713e85005f592e28cde542\transformed\jetified-dji-sdk-v5-networkImp-5.10.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.reactivex.rxjava3:rxandroid:3.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\d4018f38c86df5b048a18924361f9b20\transformed\jetified-rxandroid-3.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [com.dji:wpmzsdk:1.0.1.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\002d24d84eee508da7d6421642ff9b53\transformed\jetified-wpmzsdk-1.0.1.7\AndroidManifest.xml:2:1-9:12
+MERGED from [com.iqiyi.xcrash:xcrash-android-lib:3.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5feb7401c85fa0a41072f35f03f36999\transformed\jetified-xcrash-android-lib-3.1.0\AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:6:5-67
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:7:5-67
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:7:5-79
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:8:5-79
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:7:22-76
+uses-permission#android.permission.ACCESS_WIFI_STATE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:8:5-76
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:9:5-76
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:8:22-73
+uses-permission#android.permission.CHANGE_WIFI_STATE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:9:5-76
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:9:22-73
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:10:5-79
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:13:5-79
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:13:5-79
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:10:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:11:5-81
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:12:5-81
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:12:5-81
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:11:22-78
+uses-feature#android.hardware.usb.host
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:5-87
+	android:required
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:60-84
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:19-59
+uses-feature#android.hardware.usb.accessory
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:5-91
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:20:5-22:35
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:20:5-22:35
+	android:required
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:65-88
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:19-64
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:18:5-65
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:18:22-62
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:19:5-71
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:19:22-68
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:20:5-80
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:15:5-17:38
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:15:5-17:38
+	android:maxSdkVersion
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:17:9-35
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:20:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:21:5-22:40
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:14:5-81
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:14:5-81
+	tools:ignore
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:22:9-37
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:21:22-78
+uses-permission#android.permission.BLUETOOTH
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:25:5-68
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:10:5-68
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:10:5-68
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:25:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:26:5-74
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:11:5-74
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:11:5-74
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:26:22-71
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:29:5-77
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:29:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:30:5-94
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:30:22-91
+application
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:32:5-77:19
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:32:5-77:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a7e6c20669d0cafbc5d55bb448cce90\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a7e6c20669d0cafbc5d55bb448cce90\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4061ec82208f0055e8e41ff254cfc88\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4061ec82208f0055e8e41ff254cfc88\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\3d663e83ad6500cd7b435728de4f25c9\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\3d663e83ad6500cd7b435728de4f25c9\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:6:5-20
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\6590e6421f59210bfd6f88163aaacb03\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\6590e6421f59210bfd6f88163aaacb03\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\879cefc4637ff85caffb54e76a745a3b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\879cefc4637ff85caffb54e76a745a3b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:32:5-35:19
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:32:5-35:19
+MERGED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:24:5-29:19
+MERGED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:24:5-29:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+		REJECTED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:33:9-41
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:37:9-35
+	android:label
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:36:9-41
+	tools:targetApi
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:40:9-29
+	android:icon
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:35:9-43
+	android:allowBackup
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:34:9-35
+	android:theme
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:38:9-49
+	android:networkSecurityConfig
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:39:9-69
+	android:usesCleartextTraffic
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:34:9-45
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:33:9-47
+meta-data#com.dji.sdk.API_KEY
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:43:9-45:56
+	android:value
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:45:13-53
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:44:13-47
+uses-library#org.apache.http.legacy
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:9-88
+	android:required
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:61-85
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:23-60
+activity#com.dronebridge.app.MainActivity
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:51:9-70:20
+	android:screenOrientation
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:55:13-50
+	android:launchMode
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:54:13-43
+	android:exported
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:53:13-36
+	android:configChanges
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:56:13-74
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:52:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:58:13-61:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:59:17-69
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:59:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:60:17-77
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:60:27-74
+intent-filter#action:name:android.hardware.usb.action.USB_ACCESSORY_ATTACHED
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:64:13-66:29
+action#android.hardware.usb.action.USB_ACCESSORY_ATTACHED
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:65:17-93
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:65:25-90
+meta-data#android.hardware.usb.action.USB_ACCESSORY_ATTACHED
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:67:13-69:60
+	android:resource
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:69:17-57
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:68:17-82
+service#com.dronebridge.app.service.TelemetryService
+ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:73:9-76:40
+	android:exported
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:76:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:75:13-60
+	android:name
+		ADDED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:74:13-53
+uses-sdk
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\33b85d0ca3d453be0fcd5a29172b1d6d\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.3] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\33b85d0ca3d453be0fcd5a29172b1d6d\transformed\jetified-viewbinding-8.7.3\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a7e6c20669d0cafbc5d55bb448cce90\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a7e6c20669d0cafbc5d55bb448cce90\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4061ec82208f0055e8e41ff254cfc88\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4061ec82208f0055e8e41ff254cfc88\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a81fc6bca57dc4f479e0a875443eeebb\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a81fc6bca57dc4f479e0a875443eeebb\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\fe61d3461947f0e05219b760e7789b77\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\fe61d3461947f0e05219b760e7789b77\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\262a067919a4973ea9e5c5970a02a22e\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\262a067919a4973ea9e5c5970a02a22e\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c91bf56b974af516a72a03195a50cd55\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c91bf56b974af516a72a03195a50cd55\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\3d663e83ad6500cd7b435728de4f25c9\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-location:21.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\3d663e83ad6500cd7b435728de4f25c9\transformed\jetified-play-services-location-21.3.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\6590e6421f59210bfd6f88163aaacb03\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\6590e6421f59210bfd6f88163aaacb03\transformed\jetified-play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\0273589abdec9246d924bceebc35cbfb\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\0273589abdec9246d924bceebc35cbfb\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\634bacd23d352d516c1e74d35d0bd73a\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\634bacd23d352d516c1e74d35d0bd73a\transformed\jetified-activity-1.8.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cf5e2ad3279e709f78a5086ebed404be\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cf5e2ad3279e709f78a5086ebed404be\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\ebec7a1b91ed06030907bbe1e5d40bf5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\ebec7a1b91ed06030907bbe1e5d40bf5\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dcbd6a4277f2bd61b88f385c330e9a9b\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dcbd6a4277f2bd61b88f385c330e9a9b\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\05dfdc4a59f656c1203cb58b4c0834f6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\05dfdc4a59f656c1203cb58b4c0834f6\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\69091038f3f37749c8a11de0edc75e62\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\69091038f3f37749c8a11de0edc75e62\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1666cff9c3c688e64c301669d34280a8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1666cff9c3c688e64c301669d34280a8\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dc59e57bd939a217e667ee4fd38e7174\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\dc59e57bd939a217e667ee4fd38e7174\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\986e1c72ebd854bcbc35d40d9f06dbfa\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\986e1c72ebd854bcbc35d40d9f06dbfa\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\10a78c63f6fdf908d7d025dca5bc22d2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\10a78c63f6fdf908d7d025dca5bc22d2\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb732182fa8f6f17557cdbc27298665e\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb732182fa8f6f17557cdbc27298665e\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4bbb9ecb3b73eecf94f966e937e28f9e\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4bbb9ecb3b73eecf94f966e937e28f9e\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\075cd6e6d13a5401b18721858d7a0ab3\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\075cd6e6d13a5401b18721858d7a0ab3\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\29088c72f7cb0fa7e8c0adb39413f41d\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\29088c72f7cb0fa7e8c0adb39413f41d\transformed\jetified-lifecycle-livedata-core-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4f4057cdab9ff0ca7b77bad1d8a5df12\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4f4057cdab9ff0ca7b77bad1d8a5df12\transformed\lifecycle-livedata-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9206db9c279e60563eb43536b79c5161\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9206db9c279e60563eb43536b79c5161\transformed\jetified-lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4f1ec9577c86e51ace8fd08ad277b2e\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e4f1ec9577c86e51ace8fd08ad277b2e\transformed\lifecycle-viewmodel-2.8.7\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\332e0207ca5f058bc482f86a0b2b2560\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\332e0207ca5f058bc482f86a0b2b2560\transformed\jetified-lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\682f13df0c88006edf3cdac06c2c9a45\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\682f13df0c88006edf3cdac06c2c9a45\transformed\lifecycle-livedata-core-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9b599775ec22277b152bc016e93360b0\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\9b599775ec22277b152bc016e93360b0\transformed\jetified-lifecycle-runtime-ktx-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8df8b163f4aed4a560b2f2dd7b112d47\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8df8b163f4aed4a560b2f2dd7b112d47\transformed\jetified-lifecycle-viewmodel-ktx-2.8.7\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1ef2f125463af90130ee4ca116fa2bb3\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\1ef2f125463af90130ee4ca116fa2bb3\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.7\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5410e45721c1bf86f18ba0a6d14de8cf\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5410e45721c1bf86f18ba0a6d14de8cf\transformed\jetified-core-ktx-1.15.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a4b220860b90d93c130561fd303270cd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\a4b220860b90d93c130561fd303270cd\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7c9a2259775a25c237309f05ab1a0722\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7c9a2259775a25c237309f05ab1a0722\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f70498ad197fccaf4a7bc24f287fe347\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f70498ad197fccaf4a7bc24f287fe347\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\909765e87c1691d589469d530f271adc\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\909765e87c1691d589469d530f271adc\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\879cefc4637ff85caffb54e76a745a3b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\879cefc4637ff85caffb54e76a745a3b\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:5:5-44
+MERGED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-rxjava3:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f22c070915dc8a269c0697b78845fc3d\transformed\jetified-room-rxjava3-2.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.room:room-rxjava3:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f22c070915dc8a269c0697b78845fc3d\transformed\jetified-room-rxjava3-2.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\15d75f0e0892c93bce77854cc681c722\transformed\sqlite-framework-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\15d75f0e0892c93bce77854cc681c722\transformed\sqlite-framework-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\bb2a482c8dcb9a0a4e41ab23a219a76e\transformed\jetified-android-database-sqlcipher-4.5.0\AndroidManifest.xml:7:5-9:41
+MERGED from [net.zetetic:android-database-sqlcipher:4.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\bb2a482c8dcb9a0a4e41ab23a219a76e\transformed\jetified-android-database-sqlcipher-4.5.0\AndroidManifest.xml:7:5-9:41
+MERGED from [androidx.sqlite:sqlite:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\70d34655e69798ae914faa06dbc9cb70\transformed\sqlite-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\70d34655e69798ae914faa06dbc9cb70\transformed\sqlite-2.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c7684b2236d614f9c2a6e0291f197a42\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\c7684b2236d614f9c2a6e0291f197a42\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4210e36f5f2bebb18be6914709349fbc\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\4210e36f5f2bebb18be6914709349fbc\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\87838b578ba13f044cd8ae07c7972f64\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\87838b578ba13f044cd8ae07c7972f64\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\14b805528e2156156593ab172c1d3bf2\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\14b805528e2156156593ab172c1d3bf2\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a3dffcc11072c7be1316d0ae7c01b49\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8a3dffcc11072c7be1316d0ae7c01b49\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [com.dji:dji-sdk-v5-networkImp:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7b97f48d17713e85005f592e28cde542\transformed\jetified-dji-sdk-v5-networkImp-5.10.0\AndroidManifest.xml:5:5-44
+MERGED from [com.dji:dji-sdk-v5-networkImp:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\7b97f48d17713e85005f592e28cde542\transformed\jetified-dji-sdk-v5-networkImp-5.10.0\AndroidManifest.xml:5:5-44
+MERGED from [io.reactivex.rxjava3:rxandroid:3.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\d4018f38c86df5b048a18924361f9b20\transformed\jetified-rxandroid-3.0.0\AndroidManifest.xml:18:5-43
+MERGED from [io.reactivex.rxjava3:rxandroid:3.0.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\d4018f38c86df5b048a18924361f9b20\transformed\jetified-rxandroid-3.0.0\AndroidManifest.xml:18:5-43
+MERGED from [com.dji:wpmzsdk:1.0.1.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\002d24d84eee508da7d6421642ff9b53\transformed\jetified-wpmzsdk-1.0.1.7\AndroidManifest.xml:5:5-7:41
+MERGED from [com.dji:wpmzsdk:1.0.1.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\002d24d84eee508da7d6421642ff9b53\transformed\jetified-wpmzsdk-1.0.1.7\AndroidManifest.xml:5:5-7:41
+MERGED from [com.iqiyi.xcrash:xcrash-android-lib:3.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5feb7401c85fa0a41072f35f03f36999\transformed\jetified-xcrash-android-lib-3.1.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.iqiyi.xcrash:xcrash-android-lib:3.1.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5feb7401c85fa0a41072f35f03f36999\transformed\jetified-xcrash-android-lib-3.1.0\AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\cb70a01a5510bab558e19680c964a927\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+permission#com.dronebridge.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+uses-permission#com.dronebridge.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+uses-permission#android.permission.READ_PHONE_STATE
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:18:5-75
+	android:name
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:18:22-72
+uses-feature#0x00030000
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:23:5-25:35
+	android:glEsVersion
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:24:9-41
+	android:required
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:25:9-32
+uses-permission#android.permission.KILL_BACKGROUND_PROCESSES
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:27:5-84
+	android:name
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:27:22-81
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:28:5-76
+	android:name
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:28:22-73
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:29:5-75
+	android:name
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:29:22-72
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:30:5-75
+	android:name
+		ADDED from [com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:30:22-72
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:25:9-28:40
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:28:13-37
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:27:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:26:13-74

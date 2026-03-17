@@ -1,0 +1,51 @@
+version: "3.9"
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: drone_user
+      POSTGRES_PASSWORD: drone_pass
+      POSTGRES_DB: drone_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U drone_user -d drone_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # Nginx RTMP Server (receives RTMP stream, serves HLS)
+  nginx-rtmp:
+    build: ./nginx
+    restart: unless-stopped
+    ports:
+      - "1935:1935"   # RTMP ingest
+      - "8080:8080"   # HLS playback + stats
+    volumes:
+      - hls_data:/tmp/hls
+    depends_on:
+      - dashboard
+
+  # Next.js Dashboard
+  dashboard:
+    build: ./dashboard
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://drone_user:drone_pass@postgres:5432/drone_db
+      NEXTAUTH_SECRET: change-me-to-a-random-secret-in-production
+      NEXTAUTH_URL: http://localhost:3000
+      NEXT_PUBLIC_HLS_URL: http://localhost:8080/hls
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  hls_data:

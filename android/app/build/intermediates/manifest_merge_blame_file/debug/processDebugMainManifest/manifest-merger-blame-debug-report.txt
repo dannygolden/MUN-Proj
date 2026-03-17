@@ -1,0 +1,292 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.dronebridge.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- DJI SDK & Network Permissions -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:6:5-67
+12-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:7:5-79
+13-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:7:22-76
+14    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+14-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:8:5-76
+14-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:8:22-73
+15    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+15-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:9:5-76
+15-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:9:22-73
+16    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+16-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:10:5-79
+16-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:10:22-76
+17    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+17-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:11:5-81
+17-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:11:22-78
+18
+19    <!-- USB for DJI Controller -->
+20    <uses-feature
+20-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:5-87
+21        android:name="android.hardware.usb.host"
+21-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:19-59
+22        android:required="false" />
+22-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:14:60-84
+23    <uses-feature
+23-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:5-91
+24        android:name="android.hardware.usb.accessory"
+24-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:19-64
+25        android:required="true" />
+25-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:15:65-88
+26
+27    <!-- Camera (optional) -->
+28    <uses-permission android:name="android.permission.CAMERA" />
+28-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:18:5-65
+28-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:18:22-62
+29    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+29-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:19:5-71
+29-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:19:22-68
+30    <uses-permission
+30-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:20:5-80
+31        android:name="android.permission.READ_EXTERNAL_STORAGE"
+31-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:20:22-77
+32        android:maxSdkVersion="32" />
+32-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:17:9-35
+33    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+33-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:21:5-22:40
+33-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:21:22-78
+34
+35    <!-- Bluetooth for certain DJI controllers -->
+36    <uses-permission android:name="android.permission.BLUETOOTH" />
+36-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:25:5-68
+36-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:25:22-65
+37    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+37-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:26:5-74
+37-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:26:22-71
+38
+39    <!-- Foreground service for telemetry -->
+40    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+40-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:29:5-77
+40-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:29:22-74
+41    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+41-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:30:5-94
+41-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:30:22-91
+42
+43    <permission
+43-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+44        android:name="com.dronebridge.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+44-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+45        android:protectionLevel="signature" />
+45-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+46
+47    <uses-permission android:name="com.dronebridge.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+47-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+47-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+48    <uses-permission android:name="android.permission.READ_PHONE_STATE" /> <!-- 解码库需要用到OpenGL 3.0 -->
+48-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:18:5-75
+48-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:18:22-72
+49    <uses-feature
+49-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:23:5-25:35
+50        android:glEsVersion="0x00030000"
+50-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:24:9-41
+51        android:required="true" />
+51-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:25:9-32
+52
+53    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES" />
+53-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:27:5-84
+53-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:27:22-81
+54    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+54-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:28:5-76
+54-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:28:22-73
+55    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+55-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:29:5-75
+55-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:29:22-72
+56    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+56-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:30:5-75
+56-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:30:22-72
+57
+58    <application
+58-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:32:5-77:19
+59        android:name="com.dronebridge.app.DroneBridgeApplication"
+59-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:33:9-47
+60        android:allowBackup="true"
+60-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:34:9-35
+61        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+61-->[androidx.core:core:1.15.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\767e77db33739f7e3e268eafdefe7a18\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+62        android:debuggable="true"
+63        android:extractNativeLibs="false"
+64        android:icon="@mipmap/ic_launcher"
+64-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:35:9-43
+65        android:label="@string/app_name"
+65-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:36:9-41
+66        android:networkSecurityConfig="@xml/network_security_config"
+66-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:39:9-69
+67        android:supportsRtl="true"
+67-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:37:9-35
+68        android:theme="@style/Theme.DroneBridge"
+68-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:38:9-49
+69        android:usesCleartextTraffic="false" >
+69-->[com.dji:dji-sdk-v5-aircraft:5.10.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\517acc9eb624e2f1e3c1180b1ffcacff\transformed\jetified-dji-sdk-v5-aircraft-5.10.0\AndroidManifest.xml:34:9-45
+70
+71        <!-- DJI SDK API Key — replace with your key from developer.dji.com -->
+72        <meta-data
+72-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:43:9-45:56
+73            android:name="com.dji.sdk.API_KEY"
+73-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:44:13-47
+74            android:value="808de2742a8790e0d805e0dd" />
+74-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:45:13-53
+75
+76        <!-- DJI USB Accessory Filter -->
+77        <uses-library
+77-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:9-88
+78            android:name="org.apache.http.legacy"
+78-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:23-60
+79            android:required="false" />
+79-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:48:61-85
+80
+81        <!-- Main Activity -->
+82        <activity
+82-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:51:9-70:20
+83            android:name="com.dronebridge.app.MainActivity"
+83-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:52:13-41
+84            android:configChanges="orientation|screenSize|keyboardHidden"
+84-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:56:13-74
+85            android:exported="true"
+85-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:53:13-36
+86            android:launchMode="singleTop"
+86-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:54:13-43
+87            android:screenOrientation="landscape" >
+87-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:55:13-50
+88            <intent-filter>
+88-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:58:13-61:29
+89                <action android:name="android.intent.action.MAIN" />
+89-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:59:17-69
+89-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:59:25-66
+90
+91                <category android:name="android.intent.category.LAUNCHER" />
+91-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:60:17-77
+91-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:60:27-74
+92            </intent-filter>
+93
+94            <!-- DJI USB Accessory -->
+95            <intent-filter>
+95-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:64:13-66:29
+96                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" />
+96-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:65:17-93
+96-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:65:25-90
+97            </intent-filter>
+98
+99            <meta-data
+99-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:67:13-69:60
+100                android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
+100-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:68:17-82
+101                android:resource="@xml/accessory_filter" />
+101-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:69:17-57
+102        </activity>
+103
+104        <!-- Telemetry Service -->
+105        <service
+105-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:73:9-76:40
+106            android:name="com.dronebridge.app.service.TelemetryService"
+106-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:74:13-53
+107            android:exported="false"
+107-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:76:13-37
+108            android:foregroundServiceType="connectedDevice" />
+108-->C:\Users\HARDMOTIONS\Documents\work\drone_app\android\app\src\main\AndroidManifest.xml:75:13-60
+109
+110        <provider
+110-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+111            android:name="androidx.startup.InitializationProvider"
+111-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+112            android:authorities="com.dronebridge.app.androidx-startup"
+112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+113            android:exported="false" >
+113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+114            <meta-data
+114-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+115-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+116                android:value="androidx.startup" />
+116-->[androidx.emoji2:emoji2:1.3.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\e3669630b6d90e85013dfa2c4f113f2a\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+117            <meta-data
+117-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+118                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+118-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+119                android:value="androidx.startup" />
+119-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\f2c2a7ade17aecfe5fbd8d2f8b129b4f\transformed\jetified-lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+120            <meta-data
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+121                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+122                android:value="androidx.startup" />
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+123        </provider>
+124
+125        <activity
+125-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+126            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+126-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+127            android:exported="false"
+127-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+128            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+128-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\8ad89b23de3c63e0becac4dde76f2d02\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+129
+130        <meta-data
+130-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+131            android:name="com.google.android.gms.version"
+131-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+132            android:value="@integer/google_play_services_version" />
+132-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\2defd2037525b3cd27bee4cde3bd0ed0\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+133
+134        <receiver
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+135            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+136            android:directBootAware="false"
+136-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+137            android:enabled="true"
+137-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+138            android:exported="true"
+138-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+139            android:permission="android.permission.DUMP" >
+139-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+140            <intent-filter>
+140-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+141                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+141-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+142            </intent-filter>
+143            <intent-filter>
+143-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+144                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+145            </intent-filter>
+146            <intent-filter>
+146-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+147                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+147-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+147-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+148            </intent-filter>
+149            <intent-filter>
+149-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+150                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\55bfb83d2749f7f04fc858d06e929a90\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+151            </intent-filter>
+152        </receiver>
+153
+154        <service
+154-->[androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:25:9-28:40
+155            android:name="androidx.room.MultiInstanceInvalidationService"
+155-->[androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:26:13-74
+156            android:directBootAware="true"
+156-->[androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:27:13-43
+157            android:exported="false" />
+157-->[androidx.room:room-runtime:2.4.1] C:\Users\HARDMOTIONS\.gradle\caches\8.13\transforms\5995dcc28ad91efb0488c6d32b664834\transformed\room-runtime-2.4.1\AndroidManifest.xml:28:13-37
+158    </application>
+159
+160</manifest>

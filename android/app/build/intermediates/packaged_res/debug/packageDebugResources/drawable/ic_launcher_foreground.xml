@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Drone icon: simple quadcopter shape -->
+    <group android:translateX="18" android:translateY="18">
+        <!-- Center body -->
+        <path
+            android:fillColor="#E94560"
+            android:pathData="M30,32 L42,32 L42,40 L30,40 Z" />
+        <!-- Arms -->
+        <path
+            android:strokeColor="#E94560"
+            android:strokeWidth="3"
+            android:pathData="M36,36 L14,14" />
+        <path
+            android:strokeColor="#E94560"
+            android:strokeWidth="3"
+            android:pathData="M36,36 L58,14" />
+        <path
+            android:strokeColor="#E94560"
+            android:strokeWidth="3"
+            android:pathData="M36,36 L14,58" />
+        <path
+            android:strokeColor="#E94560"
+            android:strokeWidth="3"
+            android:pathData="M36,36 L58,58" />
+        <!-- Rotors -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M14,14 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M58,14 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M14,58 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M58,58 m-8,0 a8,8 0 1,1 16,0 a8,8 0 1,1 -16,0" />
+    </group>
+</vector>
